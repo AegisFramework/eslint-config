@@ -1,0 +1,45 @@
+{
+  "name": "@aegis-framework/eslint-config",
+  "version": "0.1.0",
+  "description": "The house formatting shared by every Aegis Framework project: @stylistic rules plus nine rules @stylistic doesn't have.",
+  "keywords": [
+    "eslint",
+    "eslintconfig",
+    "eslintplugin",
+    "formatting",
+    "style"
+  ],
+  "license": "MIT",
+  "author": "Diana Islas Ocampo <dev@hyuchia.com>",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./plugin": "./src/plugin.js",
+    "./formatting": "./src/formatting.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "test": "bun test",
+    "check": "bun run lint && bun test"
+  },
+  "dependencies": {
+    "@stylistic/eslint-plugin": "^6.0.1"
+  },
+  "peerDependencies": {
+    "eslint": ">=9.15.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.2.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
